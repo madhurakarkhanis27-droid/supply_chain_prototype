@@ -1,0 +1,17 @@
+0000000000000000000000000000000000000000 e3cf2aa403230053bdb17db582d0cdec8e15c857 Madhura Karkhanis <madhurakarkhanis@Madhuras-MacBook-Air.local> 1775788970 +0530	clone: from https://github.com/karvevaishnavi16/SUPPLY_CHAIN.git
+e3cf2aa403230053bdb17db582d0cdec8e15c857 46410f642178695bf6eb9d95c45ae487c900765b Madhura Karkhanis <madhurakarkhanis@Madhuras-MacBook-Air.local> 1775793017 +0530	pull origin main: Fast-forward
+46410f642178695bf6eb9d95c45ae487c900765b 96068db85516afbd19df9113bdb37a52c6225524 Madhura Karkhanis <madhurakarkhanis@Madhuras-MacBook-Air.local> 1775801717 +0530	commit: all modified
+96068db85516afbd19df9113bdb37a52c6225524 96068db85516afbd19df9113bdb37a52c6225524 Madhura Karkhanis <madhurakarkhanis@Madhuras-MacBook-Air.local> 1775802129 +0530	checkout: moving from main to bug-fix
+96068db85516afbd19df9113bdb37a52c6225524 96068db85516afbd19df9113bdb37a52c6225524 Madhura Karkhanis <madhurakarkhanis@Madhuras-MacBook-Air.local> 1775802248 +0530	checkout: moving from bug-fix to main
+96068db85516afbd19df9113bdb37a52c6225524 2ed453a2405d60e4ef6aba790d8732cdff74b744 Madhura Karkhanis <madhurakarkhanis@Madhuras-MacBook-Air.local> 1775804394 +0530	commit: fix issue
+2ed453a2405d60e4ef6aba790d8732cdff74b744 96068db85516afbd19df9113bdb37a52c6225524 Madhura Karkhanis <madhurakarkhanis@Madhuras-MacBook-Air.local> 1775804397 +0530	checkout: moving from main to bug-fix
+96068db85516afbd19df9113bdb37a52c6225524 242bc49fc126855f72388c1afceeb2eedd1a9c7f Madhura Karkhanis <madhurakarkhanis@Madhuras-MacBook-Air.local> 1775805188 +0530	commit: fix ./env
+242bc49fc126855f72388c1afceeb2eedd1a9c7f 242bc49fc126855f72388c1afceeb2eedd1a9c7f Madhura Karkhanis <madhurakarkhanis@Madhuras-MacBook-Air.local> 1775805240 +0530	checkout: moving from bug-fix to bug-fix
+242bc49fc126855f72388c1afceeb2eedd1a9c7f 96068db85516afbd19df9113bdb37a52c6225524 Madhura Karkhanis <madhurakarkhanis@Madhuras-MacBook-Air.local> 1775805245 +0530	checkout: moving from bug-fix to bugfix
+96068db85516afbd19df9113bdb37a52c6225524 2ed453a2405d60e4ef6aba790d8732cdff74b744 Madhura Karkhanis <madhurakarkhanis@Madhuras-MacBook-Air.local> 1775805341 +0530	checkout: moving from bugfix to main
+2ed453a2405d60e4ef6aba790d8732cdff74b744 2ed453a2405d60e4ef6aba790d8732cdff74b744 Madhura Karkhanis <madhurakarkhanis@Madhuras-MacBook-Air.local> 1775805342 +0530	checkout: moving from main to bug-fix-clean
+2ed453a2405d60e4ef6aba790d8732cdff74b744 65494583ea0a40a701a44c93157f66c45b351b84 Madhura Karkhanis <madhurakarkhanis@Madhuras-MacBook-Air.local> 1775805455 +0530	commit: merge conflict
+65494583ea0a40a701a44c93157f66c45b351b84 96068db85516afbd19df9113bdb37a52c6225524 Madhura Karkhanis <madhurakarkhanis@Madhuras-MacBook-Air.local> 1775805772 +0530	checkout: moving from bug-fix-clean to bugfix
+96068db85516afbd19df9113bdb37a52c6225524 242bc49fc126855f72388c1afceeb2eedd1a9c7f Madhura Karkhanis <madhurakarkhanis@Madhuras-MacBook-Air.local> 1775805803 +0530	checkout: moving from bugfix to bug-fix
+242bc49fc126855f72388c1afceeb2eedd1a9c7f 242bc49fc126855f72388c1afceeb2eedd1a9c7f Madhura Karkhanis <madhurakarkhanis@Madhuras-MacBook-Air.local> 1775805987 +0530	checkout: moving from bug-fix to bug-fix
+242bc49fc126855f72388c1afceeb2eedd1a9c7f 65494583ea0a40a701a44c93157f66c45b351b84 Madhura Karkhanis <madhurakarkhanis@Madhuras-MacBook-Air.local> 1775806027 +0530	checkout: moving from bug-fix to bug-fix-clean
